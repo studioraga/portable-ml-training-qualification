@@ -1,0 +1,11 @@
+{
+  "schema": "ml-qualification-policy-example-v1",
+  "status": "DRAFT_LAB_DEFAULTS_NOT_APPROVED",
+  "split": {"train": 0.70, "validation": 0.15, "test": 0.15, "max_cross_split_duplicate_count": 0, "max_cross_split_group_overlap": 0},
+  "training": {"seeds": [11, 22, 33], "patience": 5, "min_delta": 0.001, "max_loss_gap": 0.10},
+  "classification": {"min_validation_macro_f1": 0.80, "min_test_macro_f1": 0.75},
+  "fp32_equivalence": {"atol": 0.00001, "rtol": 0.0001},
+  "runtime": {"max_active_per_device": 1, "proposed_duration_sec": 3600, "sample_period_sec": 1, "hard_memory_budget_bytes": null, "max_p95_latency_ms": null, "max_thermal_c": null},
+  "quantized_equivalence": {"atol": null, "rtol": null, "min_application_accuracy": null},
+  "release": {"require_actual_target_evidence": true, "require_signed_human_approval": true, "required_gates": ["V01","V02","V03","V04","V05","V06","V07","V08","V09","V10","V11","V12","V13","V14","V15","V16","V17","V18","V19","V20"]}
+}
